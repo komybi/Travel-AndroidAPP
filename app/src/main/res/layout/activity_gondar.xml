@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- ScrollView for making content scrollable -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <!-- LinearLayout to hold the content vertically -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Gondar Title -->
+            <TextView
+                android:id="@+id/gondar_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Top Visiting Areas Around Gondar"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="16dp"
+                android:gravity="center" />
+
+            <!-- Gondar Attraction: Fasil Ghebbi (Royal Enclosure) -->
+            <TextView
+                android:id="@+id/fasil_ghebbi_desc"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Fasil Ghebbi (Royal Enclosure) - A UNESCO World Heritage Site featuring castles, palaces, and royal buildings from the 17th century. Often called the 'Camelot of Africa.'"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp" />
+
+            <ImageView
+                android:id="@+id/fasil_ghebbi_image"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:src="@drawable/gon"
+                android:layout_marginBottom="8dp" />
+
+            <Button
+                android:id="@+id/fasil_ghebbi_map_button"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="View on Map"
+                android:onClick="openFasilGhebbiMap" />
+
+            <!-- Gondar Attraction: Debre Berhan Selassie Church -->
+            <TextView
+                android:id="@+id/debre_berhan_selassie_desc"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Debre Berhan Selassie Church - Famous for its beautiful ceiling covered with painted angels and vibrant religious murals."
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp" />
+
+            <ImageView
+                android:id="@+id/debre_berhan_selassie_image"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:src="@drawable/debre_berhan_selassie"
+                android:layout_marginBottom="8dp" />
+
+            <Button
+                android:id="@+id/debre_berhan_selassie_map_button"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="View on Map"
+                android:onClick="openDebreBerhanSelassieMap" />
+
+            <!-- Gondar Attraction: Fasilides Bath -->
+            <TextView
+                android:id="@+id/fasilides_bath_desc"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Fasilides Bath (King Fasil’s Bath) - A historic bathing pool used during Timket celebrations; surrounded by large trees and a stone structure."
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp" />
+
+            <ImageView
+                android:id="@+id/fasilides_bath_image"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:src="@drawable/fasilides_bath"
+                android:layout_marginBottom="8dp" />
+
+            <Button
+                android:id="@+id/fasilides_bath_map_button"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="View on Map"
+                android:onClick="openFasilidesBathMap" />
+
+            <!-- Gondar Attraction: Qusquam Monastery -->
+            <TextView
+                android:id="@+id/qusquam_monastery_desc"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Qusquam Monastery - A serene monastery founded by Empress Mentewab with ancient relics and a quiet atmosphere."
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp" />
+
+            <ImageView
+                android:id="@+id/qusquam_monastery_image"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:src="@drawable/qusquam_monastery"
+                android:layout_marginBottom="8dp" />
+
+            <Button
+                android:id="@+id/qusquam_monastery_map_button"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="View on Map"
+                android:onClick="openQusquamMonasteryMap" />
+
+            <!-- Lalibela Attraction: Lalibela Rock-Hewn Churches -->
+            <TextView
+                android:id="@+id/lalibela_churches_desc"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Lalibela Rock-Hewn Churches - A UNESCO World Heritage Site known for its stunning 12th-century rock-carved churches, a unique feat of medieval architecture."
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp" />
+
+            <ImageView
+                android:id="@+id/lalibela_churches_image"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:src="@drawable/lalibela_churches"
+                android:layout_marginBottom="8dp" />
+
+            <Button
+                android:id="@+id/lalibela_churches_map_button"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="View on Map"
+                android:onClick="openLalibelaChurchesMap" />
+
+            <!-- Gondar Attraction: Empress Mentewab's Palace -->
+            <TextView
+                android:id="@+id/mentewabs_palace_desc"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Empress Mentewab's Palace - Ruins of a palace built by Empress Mentewab outside of the city, showcasing historical architecture."
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp" />
+
+            <ImageView
+                android:id="@+id/mentewabs_palace_image"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:src="@drawable/mentewabs_palace"
+                android:layout_marginBottom="8dp" />
+
+            <Button
+                android:id="@+id/mentewabs_palace_map_button"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="View on Map"
+                android:onClick="openMentewabsPalaceMap" />
+
+            <!-- Gondar Attraction: Tsadkane Mariam Church -->
+            <TextView
+                android:id="@+id/tsadkane_mariam_desc"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tsadkane Mariam Church - A rock-hewn church believed to be centuries old, with religious significance and a peaceful setting."
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp" />
+
+            <ImageView
+                android:id="@+id/tsadkane_mariam_image"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:src="@drawable/tsadkane_mariam"
+                android:layout_marginBottom="8dp" />
+
+            <Button
+                android:id="@+id/tsadkane_mariam_map_button"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="View on Map"
+                android:onClick="openTsadkaneMariamMap" />
+
+        </LinearLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

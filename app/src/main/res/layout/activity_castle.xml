@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#181818">
+
+    <!-- Title TextView -->
+    <TextView
+        android:id="@+id/textViewTedDrewesTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="The Castle of Prizren"
+        android:textColor="#FFFFFF"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toTopOf="@+id/imageButtonMap"
+        android:layout_marginTop="28dp"
+        android:layout_marginBottom="19dp"/>
+
+    <!-- ImageView for Ted Drewes -->
+    <ImageView
+        android:id="@+id/imageViewTedDrewes"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@+id/imageButtonMap"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintBottom_toTopOf="@+id/textViewStuffToDo"
+        android:layout_marginEnd="98dp"
+        android:layout_marginRight="98dp"
+        android:layout_marginBottom="13dp" />
+
+    <!-- TextView for Highlights -->
+    <TextView
+        android:id="@+id/textViewHighlights"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Built : 6th century  , Built by : Ottoman Empire (further expanded between the 15th and 20th century)"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        app:layout_constraintTop_toBottomOf="@+id/textViewStuffToDo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toTopOf="@+id/textViewLink"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="22dp" />
+
+    <!-- TextView for Stuff to Do -->
+    <TextView
+        android:id="@+id/textViewStuffToDo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Some short descriptions about the castle"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@+id/imageViewTedDrewes"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toTopOf="@+id/textViewHighlights"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- TextView for Link -->
+    <TextView
+        android:id="@+id/textViewLink"
+        android:layout_width="196dp"
+        android:layout_height="wrap_content"
+        android:clickable="true"
+        android:linksClickable="true"
+        android:text="Click here to see the map"
+        android:textColor="#303F8D"
+        android:textSize="16sp"
+        app:layout_constraintTop_toBottomOf="@+id/textViewHighlights"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toTopOf="@+id/buttonReturn"
+        tools:text="Click here to see the map"/>
+
+    <!-- ImageButton for Map -->
+    <ImageButton
+        android:id="@+id/imageButtonMap"
+        android:layout_width="282dp"
+        android:layout_height="91dp"
+        android:background="@drawable/fortress"
+        app:layout_constraintTop_toBottomOf="@+id/textViewTedDrewesTitle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toTopOf="@+id/imageViewTedDrewes"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp" />
+
+    <!-- Button for Return -->
+    <Button
+        android:id="@+id/buttonReturn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Return"
+        app:backgroundTint="#00897B"
+        app:layout_constraintTop_toBottomOf="@+id/textViewLink"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:layout_marginBottom="19dp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

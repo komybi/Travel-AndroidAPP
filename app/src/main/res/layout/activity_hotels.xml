@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Title for Luxury Hotels -->
+        <TextView
+            android:id="@+id/hotels_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🏨 Luxury Hotels in Ethiopia"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:paddingBottom="16dp" />
+
+        <!-- Hotel 1 - Sheraton Addis -->
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="12dp"
+            android:background="#FFFFFF"
+            android:layout_marginBottom="16dp">
+
+            <ImageView
+                android:id="@+id/sheraton_addis_image"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:src="@drawable/sheraton_addis"
+                android:scaleType="centerCrop"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:id="@+id/sheraton_addis_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Sheraton Addis, a Luxury Collection Hotel"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:paddingBottom="8dp"/>
+
+            <TextView
+                android:id="@+id/sheraton_addis_description"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Location: Taitu Street, Addis Ababa\n\nFeatures: 5-star luxury, multiple fine-dining restaurants, spa, pools, gardens\n\nHighlights: Often hosts international dignitaries and celebrities."
+                android:textSize="14sp"
+                android:textColor="#555"
+                android:paddingBottom="12dp"/>
+
+            <Button
+                android:id="@+id/sheraton_addis_map_button"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="View on Map"
+                android:textSize="16sp"
+                android:textColor="#ffffff"
+                android:background="#00796B"/>
+
+        </LinearLayout>
+
+        <!-- Hotel 2 - Ethiopian Skylight Hotel -->
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="12dp"
+            android:background="#FFFFFF"
+            android:layout_marginBottom="16dp">
+
+            <ImageView
+                android:id="@+id/ethiopian_skylight_image"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:src="@drawable/ethiopian_skylight"
+                android:scaleType="centerCrop"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:id="@+id/ethiopian_skylight_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Ethiopian Skylight Hotel"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:paddingBottom="8dp"/>
+
+            <TextView
+                android:id="@+id/ethiopian_skylight_description"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Location: Near Bole International Airport\n\nFeatures: 1000+ rooms, 19 restaurants, massive conference and event facilities\n\nHighlights: Owned by Ethiopian Airlines, ultra-modern."
+                android:textSize="14sp"
+                android:textColor="#555"
+                android:paddingBottom="12dp"/>
+
+            <Button
+                android:id="@+id/ethiopian_skylight_map_button"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="View on Map"
+                android:textSize="16sp"
+                android:textColor="#ffffff"
+                android:background="#00796B"/>
+
+        </LinearLayout>
+
+        <!-- Hotel 3 - Hilton Addis Ababa -->
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="12dp"
+            android:background="#FFFFFF"
+            android:layout_marginBottom="16dp">
+
+            <ImageView
+                android:id="@+id/hilton_addis_image"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:src="@drawable/hilton_addis"
+                android:scaleType="centerCrop"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:id="@+id/hilton_addis_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Hilton Addis Ababa"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:paddingBottom="8dp"/>
+
+            <TextView
+                android:id="@+id/hilton_addis_description"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Location: Menelik II Avenue, Addis Ababa\n\nFeatures: Large pool, fitness center, tennis courts, several bars and restaurants\n\nHighlights: Historic hotel built in 1969, unique Ethiopian-influenced design."
+                android:textSize="14sp"
+                android:textColor="#555"
+                android:paddingBottom="12dp"/>
+
+            <Button
+                android:id="@+id/hilton_addis_map_button"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="View on Map"
+                android:textSize="16sp"
+                android:textColor="#ffffff"
+                android:background="#00796B"/>
+
+        </LinearLayout>
+
+        <!-- Add similar layouts for other hotels here (Hyatt Regency, Kuriftu Resort, Limalimo Lodge, Ben Abeba Lodge) -->
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

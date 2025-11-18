@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Stagioni Restaurant -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="16dp">
+            <ImageView
+                android:id="@+id/stagioni_image"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:src="@drawable/stagioni_image"
+                android:contentDescription="Stagioni Restaurant" />
+            <TextView
+                android:id="@+id/stagioni_description"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Cuisine: Fine Italian\nSetting: Elegant, romantic, perfect for upscale dining"
+                android:textSize="16sp"
+                android:padding="8dp" />
+            <Button
+                android:id="@+id/stagioni_map_button"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="View on Map"
+                android:padding="8dp" />
+        </LinearLayout>
+
+        <!-- Summerfields Restaurant -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="16dp">
+            <ImageView
+                android:id="@+id/summerfields_image"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:src="@drawable/summerfields_image"
+                android:contentDescription="Summerfields Restaurant" />
+            <TextView
+                android:id="@+id/summerfields_description"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Cuisine: International buffet\nFeatures: Poolside dining and brunch events"
+                android:textSize="16sp"
+                android:padding="8dp" />
+            <Button
+                android:id="@+id/summerfields_map_button"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="View on Map"
+                android:padding="8dp" />
+        </LinearLayout>
+
+        <!-- Kuriftu Resort -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="16dp">
+            <ImageView
+                android:id="@+id/kuriftu_resort_image"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:src="@drawable/kuriftu_resort_image"
+                android:contentDescription="Kuriftu Resort Restaurant" />
+            <TextView
+                android:id="@+id/kuriftu_resort_description"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Cuisine: Ethiopian and continental\nHighlights: Lake view dining, fresh ingredients"
+                android:textSize="16sp"
+                android:padding="8dp" />
+            <Button
+                android:id="@+id/kuriftu_resort_map_button"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="View on Map"
+                android:padding="8dp" />
+        </LinearLayout>
+
+        <!-- Limalimo Lodge -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="16dp">
+            <ImageView
+                android:id="@+id/limalimo_lodge_image"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:src="@drawable/limalimo_lodge_image"
+                android:contentDescription="Limalimo Lodge Restaurant" />
+            <TextView
+                android:id="@+id/limalimo_lodge_description"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Cuisine: Farm-to-table style, with locally-sourced ingredients\nVibe: Cozy lodge setting with majestic nature views"
+                android:textSize="16sp"
+                android:padding="8dp" />
+            <Button
+                android:id="@+id/limalimo_lodge_map_button"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="View on Map"
+                android:padding="8dp" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

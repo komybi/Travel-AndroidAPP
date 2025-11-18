@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+package="com.example.travel">
+
+<application
+    android:allowBackup="true"
+    android:icon="@mipmap/ic_launcher"
+    android:label="@string/app_name"
+    android:roundIcon="@mipmap/ic_launcher_round"
+    android:supportsRtl="true"
+    android:theme="@style/Theme.Travel">
+
+    <!-- ⚠️ Check if this class exists. If not, keep it commented -->
+    <!-- <activity android:name=".demo" /> -->
+
+    <activity android:name=".Hotels" />
+    <activity android:name=".Restaurants" />
+    <activity android:name=".CityMuseum" />
+    <activity android:name=".TheMosque" />
+    <activity android:name=".Park" />
+    <activity android:name=".Castle" />
+    <activity android:name=".DetailsActivity" />
+    <activity android:name=".addis" />
+    <activity android:name=".HawasaActivity" />
+    <activity android:name=".AdamaActivity" />
+    <activity android:name=".DiredawaActivity" />
+    <activity android:name=".BaleActivity" />
+    <activity android:name=".HararActivity" />
+    <activity android:name=".MekeleActivity" />
+    <activity android:name=".GondarActivity" />
+
+    <!-- Main activity launcher -->
+    <activity android:name=".MainActivity"
+        android:exported="true">
+        <intent-filter>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent-filter>
+    </activity>
+
+</application>
+
+</manifest>

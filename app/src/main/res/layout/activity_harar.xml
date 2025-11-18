@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".HararActivity">
+
+    <!-- ScrollView to enable scrolling -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="16dp">
+
+            <!-- Title Section -->
+            <TextView
+                android:id="@+id/title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Top Visiting Areas Around Harar"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="16dp"
+                android:textAlignment="center"/>
+
+            <!-- Harar Jugol (Old Walled City) -->
+            <TextView
+                android:id="@+id/hararJugolTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Harar Jugol (Old Walled City)"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:layout_marginTop="32dp"
+                android:padding="16dp" />
+
+            <ImageView
+                android:id="@+id/hararJugolImage"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="16dp"
+                android:src="@drawable/harar"/>
+
+            <TextView
+                android:id="@+id/hararJugolDescription"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="A UNESCO World Heritage Site, one of the oldest Islamic cities in Africa with over 80 mosques and 100 shrines."
+                android:textSize="14sp"
+                android:layout_marginTop="8dp"
+                android:padding="16dp" />
+
+            <Button
+                android:id="@+id/hararJugolMapButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="View on Map"
+                android:onClick="openHararJugolMap"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="32dp"
+                android:padding="10dp" />
+
+            <!-- Hyena Feeding Spot -->
+            <TextView
+                android:id="@+id/hyenaFeedingTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Hyena Feeding Spot (Hyena Man Show)"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:layout_marginTop="32dp"
+                android:padding="16dp" />
+
+            <ImageView
+                android:id="@+id/hyenaFeedingImage"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="16dp"
+                android:src="@drawable/hyena_feeding_image"/>
+
+            <TextView
+                android:id="@+id/hyenaFeedingDescription"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Famous night ritual where locals feed wild hyenas by hand or even mouth."
+                android:textSize="14sp"
+                android:layout_marginTop="8dp"
+                android:padding="16dp" />
+
+            <Button
+                android:id="@+id/hyenaFeedingMapButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="View on Map"
+                android:onClick="openHyenaFeedingMap"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="32dp"
+                android:padding="10dp" />
+
+            <!-- Arthur Rimbaud Cultural Centre -->
+            <TextView
+                android:id="@+id/rimbaudCulturalCentreTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Arthur Rimbaud Cultural Centre"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:layout_marginTop="32dp"
+                android:padding="16dp" />
+
+            <ImageView
+                android:id="@+id/rimbaudCulturalCentreImage"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="16dp"
+                android:src="@drawable/rimbaud_cultural_centre_image"/>
+
+            <TextView
+                android:id="@+id/rimbaudCulturalCentreDescription"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Dedicated to the French poet who lived in Harar. A museum with photos, manuscripts, and more."
+                android:textSize="14sp"
+                android:layout_marginTop="8dp"
+                android:padding="16dp" />
+
+            <Button
+                android:id="@+id/rimbaudCulturalCentreMapButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="View on Map"
+                android:onClick="openRimbaudCulturalCentreMap"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="32dp"
+                android:padding="10dp"
+                tools:ignore="OnClick" />
+
+            <!-- Harar Market -->
+            <TextView
+                android:id="@+id/hararMarketTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Harar Market (Harar Gidir Megalo)"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:layout_marginTop="32dp"
+                android:padding="16dp" />
+
+            <ImageView
+                android:id="@+id/hararMarketImage"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="16dp"
+                android:src="@drawable/harar_market_image"/>
+
+            <TextView
+                android:id="@+id/hararMarketDescription"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Bustling traditional market with colorful fabrics, spices, and local goods."
+                android:textSize="14sp"
+                android:layout_marginTop="8dp"
+                android:padding="16dp" />
+
+            <Button
+                android:id="@+id/hararMarketMapButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="View on Map"
+                android:onClick="openHararMarketMap"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="32dp"
+                android:padding="10dp" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

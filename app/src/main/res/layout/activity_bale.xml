@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Arbaminch Title -->
+        <TextView
+            android:id="@+id/arbaminch_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Top Visiting Areas Around Arbaminch"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp"
+            android:gravity="center" />
+
+        <!-- Arbaminch Attraction: Nechisar National Park -->
+        <TextView
+            android:id="@+id/nechisar_national_park_desc"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nechisar National Park - Known for its diverse wildlife like zebras, gazelles, and antelopes, and beautiful landscapes including lakes and mountains."
+            android:textSize="16sp"
+            android:layout_marginBottom="8dp" />
+
+        <ImageView
+            android:id="@+id/nechisar_national_park_image"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:src="@drawable/nechisar_national_park"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/nechisar_national_park_map_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="View on Map"
+            android:onClick="openNechisarNationalParkMap" />
+
+        <!-- Arbaminch Attraction: Lake Chamo -->
+        <TextView
+            android:id="@+id/lake_chamo_desc"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Lake Chamo - A stunning lake known for its crocodile population and scenic boat rides. A great spot for photography and nature lovers."
+            android:textSize="16sp"
+            android:layout_marginBottom="8dp" />
+
+        <ImageView
+            android:id="@+id/lake_chamo_image"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:src="@drawable/lake_chamo"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/lake_chamo_map_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="View on Map"
+            android:onClick="openLakeChamoMap" />
+
+        <!-- Arbaminch Attraction: Dorze Village -->
+        <TextView
+            android:id="@+id/dorze_village_desc"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Dorze Village - Famous for its traditional bamboo houses and woven products, as well as its scenic views of the surrounding mountains."
+            android:textSize="16sp"
+            android:layout_marginBottom="8dp" />
+
+        <ImageView
+            android:id="@+id/dorze_village_image"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:src="@drawable/dorze_village"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/dorze_village_map_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="View on Map"
+            android:onClick="openDorzeVillageMap" />
+
+        <!-- Arbaminch Attraction: Abaya Lake -->
+        <TextView
+            android:id="@+id/abaya_lake_desc"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Abaya Lake - A serene and peaceful lake with views of volcanic mountains, ideal for boating and nature walks."
+            android:textSize="16sp"
+            android:layout_marginBottom="8dp" />
+
+        <ImageView
+            android:id="@+id/abaya_lake_image"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:src="@drawable/abaya_lake"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/abaya_lake_map_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="View on Map"
+            android:onClick="openAbayaLakeMap" />
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Title for Ethiopia Airport -->
+        <TextView
+            android:id="@+id/airport_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="✈️ Ethiopia Airport"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:paddingBottom="12dp" />
+
+        <!-- Airport Image Section -->
+        <ImageView
+            android:id="@+id/airport_image"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:src="@drawable/air"
+        android:scaleType="centerCrop"
+        android:layout_marginBottom="16dp"/>
+
+        <!-- Airport Information Section -->
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="12dp"
+            android:background="#FFFFFF"
+            android:layout_marginBottom="16dp"
+            android:layout_gravity="center">
+
+            <TextView
+                android:id="@+id/airport_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Bole International Airport"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:paddingBottom="8dp"/>
+
+            <TextView
+                android:id="@+id/airport_location"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Addis Ababa, Ethiopia"
+                android:textSize="16sp"
+                android:textColor="#777"
+                android:paddingBottom="8dp"/>
+
+            <TextView
+                android:id="@+id/airport_services"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Services: Duty-Free Shopping, Restaurants, VIP Lounges, Car Rentals"
+                android:textSize="14sp"
+                android:textColor="#555" />
+
+        </LinearLayout>
+
+        <!-- Map Location Button -->
+        <Button
+            android:id="@+id/open_map_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="View on Map"
+            android:textSize="18sp"
+            android:textColor="#ffffff"
+            android:background="#00796B"
+            android:layout_marginTop="16dp"
+            android:padding="12dp"/>
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>
